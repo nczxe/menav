@@ -12,6 +12,21 @@ categories:
   - name: 置顶
     icon: fas fa-star # 分类图标
     sites:
+      - name: Blog
+        url: https://blog.tncrr.us.kg/
+        icon: fas fa-blog
+        description: 个人博客
+        faviconUrl: https://blog.tncrr.us.kg/favicon.ico
+      - name: Openlist个人网盘
+        url: https://openlist.tncrr.us.kg/
+        icon: fas fa-cloud
+        description: 个人网盘
+        faviconUrl: https://openlist.tncrr.us.kg/favicon.ico
+      - name: NodeWarden
+        url: https://pw.tncrr.us.kg/
+        icon: fas fa-key
+        description: 密码存储服务
+        faviconUrl: https://pw.tncrr.us.kg/favicon.ico
       - name: Linux.do # 站点名称
         url: https://linux.do/ # http/https URL（favicon 模式将尝试加载站点图标）
         icon: fab fa-linux # 手动图标：manual 模式使用；favicon 模式下作为回退

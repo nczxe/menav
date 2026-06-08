@@ -16,18 +16,30 @@ categories:
   - name: 个人项目
     icon: fas fa-code # 分类图标（Font Awesome）
     sites:
-      - name: MeNav
+      - name: Blog
         icon: fab fa-github # 手动图标（manual 模式显示；favicon 模式下作为回退）
-        description: 一键部署的个人导航站生成器，支持书签导入与自动构建，轻松整理展示您的网络收藏 # 站点描述
-        url: https://github.com/rbetree/menav
-      - name: MarksVault
+        description: 静态托管的个人博客，从fuwari模板生成 # 站点描述
+        url: https://github.com/nczxe/fuwariT
+      - name: CN-Blog
         icon: fab fa-github
-        description: 一个强大的浏览器扩展，用于智能管理、整理和安全备份您的书签数据
-        url: 'https://github.com/rbetree/MarksVault'
+        description: 用于CN地区的个人博客，从fuwari模板生成 # 站点描述
+        url: 'https://github.com/nczxe/FuwariT-CN'
+      - name: Xget
+        icon: fab fa-github
+        description: Xget自行部署于wokers的版本 # 站点描述
+        url: 'https://github.com/nczxe/xget'
   - name: star
     icon: fas fa-star
     sites:
-      - name: CLIProxyAPI
+      - name: fuwari
         icon: fab fa-github
-        description: Wrap Gemini CLI, Antigravity, ChatGPT Codex, Claude Code, Qwen Code, iFlow as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini 2.5 Pro, GPT 5, Claude, Qwen model through API
-        url: 'https://github.com/router-for-me/CLIProxyAPI'
+        description: 一个基于astro的个人博客模板
+        url: https://github.com/saicaca/fuwari
+      - name: telegraph-Image
+        icon: fab fa-github
+        description: 一个基于telegraph与Cloudflare Pages的图床服务
+        url: https://github.com/x-dr/telegraph-Image
+      - name: DigitalPlatDev/FreeDomain
+        icon: fab fa-github
+        description: 一个免费域名获取服务项目地址，可能需要KYC验证
+        url: https://github.com/DigitalPlatDev/FreeDomain

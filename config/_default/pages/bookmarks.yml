@@ -31,8 +31,8 @@ categories:
       - name: '国际平台'
         icon: 'fas fa-globe'
         sites:
-          - name: 'Twitter'
-            url: 'https://twitter.com/'
+          - name: 'X'
+            url: 'https://x.com/'
             icon: 'fab fa-twitter'
             description: '微博客社交平台'
           - name: 'LinkedIn'
