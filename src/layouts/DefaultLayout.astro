@@ -38,7 +38,21 @@ const themeMode = site.theme?.mode || 'dark';
 const favicon = site.favicon || 'menav.svg';
 const fontAwesomeCssUrl =
   'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css';
-const fontAwesomePreload = `<link rel="preload" href="${fontAwesomeCssUrl}" as="style" onload="this.onload=null;this.rel='stylesheet'" />`;
+const fontAwesomePreload =
+  '<link rel="preload" href="' +
+  fontAwesomeCssUrl +
+  '" as="style" onload="this.onload=null;this.rel=\'stylesheet\'" />';
+
+function formatFooterYearRange(
+  footer: string | undefined,
+  year: number | undefined
+): string | undefined {
+  if (!footer) return undefined;
+  if (year === undefined) return footer;
+  return footer.replace(/- /, '-' + year + ' ');
+}
+
+const footerText = formatFooterYearRange(site.footer, currentYear);
 ---
 
 <!doctype html>
@@ -110,13 +124,26 @@ const fontAwesomePreload = `<link rel="preload" href="${fontAwesomeCssUrl}" as="
 
         <div class="sidebar-footer">
           <div class="copyright">
-            <p>
-              © {currentYear}
-              <a href="https://github.com/rbetree/menav" target="_blank" rel="noopener">MeNav</a>
-            </p>
-            <p>
-              by <a href="https://github.com/rbetree" target="_blank" rel="noopener">rbetree</a>
-            </p>
+            {
+              footerText ? (
+                <p>© {footerText}</p>
+              ) : (
+                <>
+                  <p>
+                    © {currentYear}
+                    <a href="https://github.com/rbetree/menav" target="_blank" rel="noopener">
+                      MeNav
+                    </a>
+                  </p>
+                  <p>
+                    by{' '}
+                    <a href="https://github.com/rbetree" target="_blank" rel="noopener">
+                      rbetree
+                    </a>
+                  </p>
+                </>
+              )
+            }
           </div>
         </div>
       </nav>
