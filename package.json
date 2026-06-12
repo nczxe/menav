@@ -33,7 +33,10 @@
     "prepare": "husky",
     "dev:astro": "node -r ./scripts/register-ts.cjs ./scripts/dev-astro.ts",
     "test:browser": "node -r ./scripts/register-ts.cjs ./scripts/test-browser.ts",
-    "prepack": "npm run build:lib"
+    "prepack": "npm run build:lib",
+    "generate-types": "wrangler types",
+    "deploy": "npm run build && wrangler deploy",
+    "preview": "npm run build && wrangler dev"
   },
   "keywords": [
     "navigation",
@@ -43,6 +46,7 @@
   "author": "Your Name",
   "license": "AGPL-3.0-only",
   "dependencies": {
+    "@astrojs/cloudflare": "^13.6.1",
     "js-yaml": "^4.2.0",
     "markdown-it": "^14.2.0",
     "rss-parser": "^3.13.0",
@@ -58,10 +62,12 @@
     "playwright": "^1.60.0",
     "prettier": "^3.8.3",
     "prettier-plugin-astro": "^0.14.1",
-    "serve": "^14.2.6"
+    "serve": "^14.2.6",
+    "wrangler": "^4.98.0"
   },
   "overrides": {
-    "brace-expansion": "1.1.12"
+    "brace-expansion": "1.1.12",
+    "vite": "^7"
   },
   "lint-staged": {
     "**/*.js": "node ./node_modules/prettier/bin/prettier.cjs --write --ignore-unknown",
