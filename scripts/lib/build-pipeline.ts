@@ -108,8 +108,8 @@ function runBuildPipeline(options: BuildPipelineOptions): boolean {
     if (
       !runStep(
         log,
-        'prepare astro public',
-        path.join(repoRoot, 'scripts', 'prepare-astro-public.ts')
+        'generate-data',
+        path.join(repoRoot, 'scripts', 'generate-data.ts')
       )
     ) {
       return false;

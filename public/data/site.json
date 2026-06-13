@@ -1,0 +1,146 @@
+{
+  "site": {
+    "title": "FR-NEXT Site Navigation",
+    "description": "F_S-N",
+    "author": "FR-NEXT",
+    "favicon": "menav.svg",
+    "logo_text": "FSN",
+    "footer": "2025- FR-NEXT",
+    "icons": {
+      "mode": "favicon",
+      "region": "cn"
+    },
+    "security": {
+      "allowedSchemes": ["http", "https", "mailto", "tel"]
+    },
+    "theme": {
+      "mode": "dark"
+    },
+    "fonts": {
+      "source": "css",
+      "cssUrl": "https://fontsapi.zeoseven.com/292/main/result.css",
+      "preload": true,
+      "family": "LXGW WenKai",
+      "weight": "normal"
+    },
+    "profile": {
+      "title": "欢迎！",
+      "subtitle": "Welcome to FSN(FR-NEXT Site Navigation)"
+    },
+    "rss": {
+      "enabled": true,
+      "cacheDir": "dev",
+      "fetch": {
+        "timeoutMs": 10000,
+        "totalTimeoutMs": 60000,
+        "concurrency": 5,
+        "maxRetries": 1,
+        "maxRedirects": 3
+      },
+      "articles": {
+        "perSite": 8,
+        "total": 50,
+        "summaryMaxLength": 200
+      }
+    },
+    "github": {
+      "username": "nczxe",
+      "heatmapColor": "37b24d",
+      "cacheDir": "dev"
+    },
+    "social": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/nczxe",
+        "icon": "fab fa-github"
+      },
+      {
+        "name": "Telegram",
+        "url": "https://t.me/FR_NEXT_TNCRR",
+        "icon": "fab fa-telegram"
+      },
+      {
+        "name": "Twitter",
+        "url": "https://x.com/TNCRR_FR_NEXT",
+        "icon": "fab fa-twitter"
+      },
+      {
+        "name": "Steam",
+        "url": "https://steamcommunity.com/id/tncrr/",
+        "icon": "fab fa-steam"
+      }
+    ],
+    "navigation": [
+      {
+        "name": "常用",
+        "icon": "fas fa-star",
+        "id": "common"
+      },
+      {
+        "name": "项目",
+        "icon": "fas fa-project-diagram",
+        "id": "projects"
+      },
+      {
+        "name": "文章",
+        "icon": "fas fa-book",
+        "id": "articles"
+      },
+      {
+        "name": "书签",
+        "icon": "fas fa-bookmark",
+        "id": "bookmarks"
+      },
+      {
+        "name": "关于",
+        "icon": "fas fa-file-alt",
+        "id": "content"
+      }
+    ],
+    "logo": null
+  },
+  "fonts": {
+    "source": "css",
+    "cssUrl": "https://fontsapi.zeoseven.com/292/main/result.css",
+    "preload": true,
+    "family": "LXGW WenKai",
+    "weight": "normal"
+  },
+  "profile": {
+    "title": "欢迎！",
+    "subtitle": "Welcome to FSN(FR-NEXT Site Navigation)"
+  },
+  "social": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/nczxe",
+      "icon": "fab fa-github"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://t.me/FR_NEXT_TNCRR",
+      "icon": "fab fa-telegram"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://x.com/TNCRR_FR_NEXT",
+      "icon": "fab fa-twitter"
+    },
+    {
+      "name": "Steam",
+      "url": "https://steamcommunity.com/id/tncrr/",
+      "icon": "fab fa-steam"
+    }
+  ],
+  "icons": {
+    "mode": "favicon",
+    "region": "cn"
+  },
+  "renderContext": {
+    "icons": {
+      "mode": "favicon",
+      "region": "cn"
+    },
+    "allowedSchemes": ["http", "https", "mailto", "tel"]
+  }
+}

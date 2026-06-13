@@ -1,8 +1,10 @@
 ---
-import { loadConfig } from '../lib/config/index.ts';
+import fs from 'node:fs';
+import path from 'node:path';
 
-const config = loadConfig();
-const title = config?.site?.title || 'MeNav';
+const dataDir = path.join(process.cwd(), 'public', 'data');
+const siteData = JSON.parse(fs.readFileSync(path.join(dataDir, 'site.json'), 'utf8'));
+const title = siteData?.site?.title || 'MeNav';
 ---
 
 <!doctype html>

@@ -1,0 +1,55 @@
+{
+  "version": "1.4.0",
+  "timestamp": "2026-06-13T02:49:47.146Z",
+  "icons": {
+    "mode": "favicon",
+    "region": "cn"
+  },
+  "data": {
+    "homePageId": "common",
+    "pageRegistry": [
+      {
+        "id": "common",
+        "name": "常用",
+        "template": "page",
+        "active": true
+      },
+      {
+        "id": "projects",
+        "name": "项目",
+        "template": "projects",
+        "active": false
+      },
+      {
+        "id": "articles",
+        "name": "文章",
+        "template": "articles",
+        "active": false
+      },
+      {
+        "id": "bookmarks",
+        "name": "书签",
+        "template": "bookmarks",
+        "active": false
+      },
+      {
+        "id": "content",
+        "name": "关于",
+        "template": "content",
+        "active": false
+      }
+    ],
+    "pageTemplates": {
+      "common": "page",
+      "projects": "projects",
+      "articles": "articles",
+      "bookmarks": "bookmarks",
+      "content": "content"
+    },
+    "site": {
+      "security": {
+        "allowedSchemes": ["http", "https", "mailto", "tel"]
+      }
+    }
+  }
+}

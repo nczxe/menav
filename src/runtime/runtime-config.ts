@@ -1,10 +1,9 @@
 import type { MenavConfig } from './types';
 
-import { SELECTORS, byId } from './dom/selectors.ts';
+const RUNTIME_CONFIG_URL = './data/runtime-config.json';
 
-let runtimeConfigCacheReady = false;
-let runtimeConfigCacheRaw: string | null = null;
-let runtimeConfigCacheValue: MenavConfig | null = null;
+let runtimeConfigCache: MenavConfig | null = null;
+let runtimeConfigPromise: Promise<MenavConfig | null> | null = null;
 
 function cloneConfig(config: MenavConfig | null): MenavConfig | null {
   if (config === null) return null;
@@ -16,22 +15,33 @@ function cloneConfig(config: MenavConfig | null): MenavConfig | null {
   return JSON.parse(JSON.stringify(config)) as MenavConfig;
 }
 
-function getRuntimeConfig(options?: { clone?: boolean }): MenavConfig | null {
-  const configData = byId(SELECTORS.runtimeConfigData);
-  if (!configData) return null;
-
-  const raw = configData.textContent || '';
-  if (!runtimeConfigCacheReady || runtimeConfigCacheRaw !== raw) {
-    runtimeConfigCacheValue = JSON.parse(raw) as MenavConfig;
-    runtimeConfigCacheRaw = raw;
-    runtimeConfigCacheReady = true;
+async function getRuntimeConfig(options?: { clone?: boolean }): Promise<MenavConfig | null> {
+  if (runtimeConfigCache) {
+    return options?.clone ? cloneConfig(runtimeConfigCache) : runtimeConfigCache;
   }
 
-  if (options && options.clone) {
-    return cloneConfig(runtimeConfigCacheValue);
+  if (runtimeConfigPromise) {
+    return runtimeConfigPromise;
   }
 
-  return runtimeConfigCacheValue;
+  runtimeConfigPromise = fetch(RUNTIME_CONFIG_URL)
+    .then((response) => {
+      if (!response.ok) {
+        throw new Error(`Failed to fetch runtime config: ${response.status}`);
+      }
+      return response.json() as Promise<MenavConfig>;
+    })
+    .then((config) => {
+      runtimeConfigCache = config;
+      return config;
+    })
+    .catch((error) => {
+      console.error('[MeNav] Failed to load runtime config:', error);
+      return null;
+    });
+
+  const config = await runtimeConfigPromise;
+  return options?.clone ? cloneConfig(config) : config;
 }
 
 export { getRuntimeConfig };

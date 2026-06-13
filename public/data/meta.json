@@ -1,0 +1,8 @@
+{
+  "generatedAt": "2026-06-13T02:49:47.170Z",
+  "generatedBy": "MeNav",
+  "version": "1.4.0",
+  "currentYear": 2026,
+  "fontLinks": "<link rel=\"preconnect\" href=\"https://fontsapi.zeoseven.com\" crossorigin>\n<link rel=\"preload\" href=\"https://fontsapi.zeoseven.com/292/main/result.css\" as=\"style\" onload=\"this.onload=null;this.rel='stylesheet'\">\n<noscript><link rel=\"stylesheet\" href=\"https://fontsapi.zeoseven.com/292/main/result.css\"></noscript>",
+  "fontCss": ":root {\n  --font-body: \"LXGW WenKai\";\n  --font-weight-body: normal;\n}\n"
+}

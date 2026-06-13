@@ -1,0 +1,2145 @@
+{
+  "navigation": [
+    {
+      "name": "常用",
+      "icon": "fas fa-star",
+      "id": "common"
+    },
+    {
+      "name": "项目",
+      "icon": "fas fa-project-diagram",
+      "id": "projects"
+    },
+    {
+      "name": "文章",
+      "icon": "fas fa-book",
+      "id": "articles"
+    },
+    {
+      "name": "书签",
+      "icon": "fas fa-bookmark",
+      "id": "bookmarks"
+    },
+    {
+      "name": "关于",
+      "icon": "fas fa-file-alt",
+      "id": "content"
+    }
+  ],
+  "navigationData": [
+    {
+      "name": "常用",
+      "icon": "fas fa-star",
+      "id": "common",
+      "isActive": false,
+      "active": false,
+      "submenu": [
+        {
+          "name": "置顶",
+          "icon": "fas fa-star",
+          "sites": [
+            {
+              "name": "Blog",
+              "url": "https://blog.tncrr.us.kg/",
+              "icon": "fas fa-blog",
+              "description": "个人博客",
+              "faviconUrl": "https://blog.tncrr.us.kg/favicon.ico",
+              "external": true
+            },
+            {
+              "name": "Openlist个人网盘",
+              "url": "https://openlist.tncrr.us.kg/",
+              "icon": "fas fa-cloud",
+              "description": "个人网盘",
+              "faviconUrl": "https://openlist.tncrr.us.kg/favicon.ico",
+              "external": true
+            },
+            {
+              "name": "NodeWarden",
+              "url": "https://pw.tncrr.us.kg/",
+              "icon": "fas fa-key",
+              "description": "密码存储服务",
+              "faviconUrl": "https://pw.tncrr.us.kg/favicon.ico",
+              "external": true
+            },
+            {
+              "name": "Linux.do",
+              "url": "https://linux.do/",
+              "icon": "fab fa-linux",
+              "description": "新的理想型社区",
+              "external": true
+            },
+            {
+              "name": "Menav",
+              "url": "https://rbetree.github.io/menav",
+              "icon": "fas fa-star",
+              "description": "个人导航站",
+              "faviconUrl": "assets/menav.svg",
+              "external": true
+            },
+            {
+              "name": "Google",
+              "url": "https://www.google.com",
+              "icon": "fab fa-google",
+              "description": "全球最大的搜索引擎",
+              "external": true
+            },
+            {
+              "name": "GitHub",
+              "url": "https://www.github.com",
+              "icon": "fab fa-github",
+              "description": "代码托管平台",
+              "external": true
+            },
+            {
+              "name": "Stack Overflow",
+              "url": "https://stackoverflow.com",
+              "icon": "fab fa-stack-overflow",
+              "description": "程序员问答社区",
+              "external": true
+            },
+            {
+              "name": "ChatGPT",
+              "url": "https://chat.openai.com",
+              "icon": "fas fa-robot",
+              "description": "AI智能助手",
+              "external": true
+            },
+            {
+              "name": "YouTube",
+              "url": "https://www.youtube.com",
+              "icon": "fab fa-youtube",
+              "description": "视频分享平台",
+              "external": true
+            },
+            {
+              "name": "Twitter",
+              "url": "https://twitter.com",
+              "icon": "fab fa-twitter",
+              "description": "社交媒体平台",
+              "external": true
+            },
+            {
+              "name": "Reddit",
+              "url": "https://www.reddit.com",
+              "icon": "fab fa-reddit",
+              "description": "社区讨论平台",
+              "external": true
+            }
+          ],
+          "slug": "置顶",
+          "cards": [
+            {
+              "pageId": "common",
+              "title": "Blog",
+              "description": "个人博客",
+              "url": "https://blog.tncrr.us.kg/",
+              "safeUrl": "https://blog.tncrr.us.kg/",
+              "icon": "fas fa-blog",
+              "type": "site",
+              "faviconUrl": "https://blog.tncrr.us.kg/favicon.ico",
+              "external": true,
+              "categoryId": "置顶",
+              "categoryName": "置顶",
+              "categoryPath": ["置顶"],
+              "searchText": "blog 个人博客"
+            },
+            {
+              "pageId": "common",
+              "title": "Openlist个人网盘",
+              "description": "个人网盘",
+              "url": "https://openlist.tncrr.us.kg/",
+              "safeUrl": "https://openlist.tncrr.us.kg/",
+              "icon": "fas fa-cloud",
+              "type": "site",
+              "faviconUrl": "https://openlist.tncrr.us.kg/favicon.ico",
+              "external": true,
+              "categoryId": "置顶",
+              "categoryName": "置顶",
+              "categoryPath": ["置顶"],
+              "searchText": "openlist个人网盘 个人网盘"
+            },
+            {
+              "pageId": "common",
+              "title": "NodeWarden",
+              "description": "密码存储服务",
+              "url": "https://pw.tncrr.us.kg/",
+              "safeUrl": "https://pw.tncrr.us.kg/",
+              "icon": "fas fa-key",
+              "type": "site",
+              "faviconUrl": "https://pw.tncrr.us.kg/favicon.ico",
+              "external": true,
+              "categoryId": "置顶",
+              "categoryName": "置顶",
+              "categoryPath": ["置顶"],
+              "searchText": "nodewarden 密码存储服务"
+            },
+            {
+              "pageId": "common",
+              "title": "Linux.do",
+              "description": "新的理想型社区",
+              "url": "https://linux.do/",
+              "safeUrl": "https://linux.do/",
+              "icon": "fab fa-linux",
+              "type": "site",
+              "external": true,
+              "categoryId": "置顶",
+              "categoryName": "置顶",
+              "categoryPath": ["置顶"],
+              "searchText": "linux.do 新的理想型社区"
+            },
+            {
+              "pageId": "common",
+              "title": "Menav",
+              "description": "个人导航站",
+              "url": "https://rbetree.github.io/menav",
+              "safeUrl": "https://rbetree.github.io/menav",
+              "icon": "fas fa-star",
+              "type": "site",
+              "faviconUrl": "assets/menav.svg",
+              "external": true,
+              "categoryId": "置顶",
+              "categoryName": "置顶",
+              "categoryPath": ["置顶"],
+              "searchText": "menav 个人导航站"
+            },
+            {
+              "pageId": "common",
+              "title": "Google",
+              "description": "全球最大的搜索引擎",
+              "url": "https://www.google.com",
+              "safeUrl": "https://www.google.com",
+              "icon": "fab fa-google",
+              "type": "site",
+              "external": true,
+              "categoryId": "置顶",
+              "categoryName": "置顶",
+              "categoryPath": ["置顶"],
+              "searchText": "google 全球最大的搜索引擎"
+            },
+            {
+              "pageId": "common",
+              "title": "GitHub",
+              "description": "代码托管平台",
+              "url": "https://www.github.com",
+              "safeUrl": "https://www.github.com",
+              "icon": "fab fa-github",
+              "type": "site",
+              "external": true,
+              "categoryId": "置顶",
+              "categoryName": "置顶",
+              "categoryPath": ["置顶"],
+              "searchText": "github 代码托管平台"
+            },
+            {
+              "pageId": "common",
+              "title": "Stack Overflow",
+              "description": "程序员问答社区",
+              "url": "https://stackoverflow.com",
+              "safeUrl": "https://stackoverflow.com",
+              "icon": "fab fa-stack-overflow",
+              "type": "site",
+              "external": true,
+              "categoryId": "置顶",
+              "categoryName": "置顶",
+              "categoryPath": ["置顶"],
+              "searchText": "stack overflow 程序员问答社区"
+            },
+            {
+              "pageId": "common",
+              "title": "ChatGPT",
+              "description": "AI智能助手",
+              "url": "https://chat.openai.com",
+              "safeUrl": "https://chat.openai.com",
+              "icon": "fas fa-robot",
+              "type": "site",
+              "external": true,
+              "categoryId": "置顶",
+              "categoryName": "置顶",
+              "categoryPath": ["置顶"],
+              "searchText": "chatgpt ai智能助手"
+            },
+            {
+              "pageId": "common",
+              "title": "YouTube",
+              "description": "视频分享平台",
+              "url": "https://www.youtube.com",
+              "safeUrl": "https://www.youtube.com",
+              "icon": "fab fa-youtube",
+              "type": "site",
+              "external": true,
+              "categoryId": "置顶",
+              "categoryName": "置顶",
+              "categoryPath": ["置顶"],
+              "searchText": "youtube 视频分享平台"
+            },
+            {
+              "pageId": "common",
+              "title": "Twitter",
+              "description": "社交媒体平台",
+              "url": "https://twitter.com",
+              "safeUrl": "https://twitter.com",
+              "icon": "fab fa-twitter",
+              "type": "site",
+              "external": true,
+              "categoryId": "置顶",
+              "categoryName": "置顶",
+              "categoryPath": ["置顶"],
+              "searchText": "twitter 社交媒体平台"
+            },
+            {
+              "pageId": "common",
+              "title": "Reddit",
+              "description": "社区讨论平台",
+              "url": "https://www.reddit.com",
+              "safeUrl": "https://www.reddit.com",
+              "icon": "fab fa-reddit",
+              "type": "site",
+              "external": true,
+              "categoryId": "置顶",
+              "categoryName": "置顶",
+              "categoryPath": ["置顶"],
+              "searchText": "reddit 社区讨论平台"
+            }
+          ]
+        },
+        {
+          "name": "学习资源",
+          "icon": "fas fa-graduation-cap",
+          "sites": [
+            {
+              "name": "哔哩哔哩",
+              "url": "https://www.bilibili.com",
+              "icon": "fas fa-play-circle",
+              "description": "视频学习平台",
+              "external": true
+            },
+            {
+              "name": "掘金",
+              "url": "https://juejin.cn",
+              "icon": "fas fa-book",
+              "description": "高质量技术社区",
+              "external": true
+            },
+            {
+              "name": "LeetCode",
+              "url": "https://leetcode.cn",
+              "icon": "fas fa-code",
+              "description": "算法刷题平台",
+              "external": true
+            }
+          ],
+          "slug": "学习资源",
+          "cards": [
+            {
+              "pageId": "common",
+              "title": "哔哩哔哩",
+              "description": "视频学习平台",
+              "url": "https://www.bilibili.com",
+              "safeUrl": "https://www.bilibili.com",
+              "icon": "fas fa-play-circle",
+              "type": "site",
+              "external": true,
+              "categoryId": "学习资源",
+              "categoryName": "学习资源",
+              "categoryPath": ["学习资源"],
+              "searchText": "哔哩哔哩 视频学习平台"
+            },
+            {
+              "pageId": "common",
+              "title": "掘金",
+              "description": "高质量技术社区",
+              "url": "https://juejin.cn",
+              "safeUrl": "https://juejin.cn",
+              "icon": "fas fa-book",
+              "type": "site",
+              "external": true,
+              "categoryId": "学习资源",
+              "categoryName": "学习资源",
+              "categoryPath": ["学习资源"],
+              "searchText": "掘金 高质量技术社区"
+            },
+            {
+              "pageId": "common",
+              "title": "LeetCode",
+              "description": "算法刷题平台",
+              "url": "https://leetcode.cn",
+              "safeUrl": "https://leetcode.cn",
+              "icon": "fas fa-code",
+              "type": "site",
+              "external": true,
+              "categoryId": "学习资源",
+              "categoryName": "学习资源",
+              "categoryPath": ["学习资源"],
+              "searchText": "leetcode 算法刷题平台"
+            }
+          ]
+        },
+        {
+          "name": "设计资源",
+          "icon": "fas fa-palette",
+          "sites": [
+            {
+              "name": "Figma",
+              "url": "https://www.figma.com",
+              "icon": "fab fa-figma",
+              "description": "在线设计工具",
+              "external": true
+            },
+            {
+              "name": "Dribbble",
+              "url": "https://dribbble.com",
+              "icon": "fab fa-dribbble",
+              "description": "设计师社区",
+              "external": true
+            },
+            {
+              "name": "IconFont",
+              "url": "https://www.iconfont.cn",
+              "icon": "fas fa-icons",
+              "description": "图标资源库",
+              "external": true
+            },
+            {
+              "name": "Adobe XD",
+              "url": "https://www.adobe.com/products/xd.html",
+              "icon": "fab fa-adobe",
+              "description": "UI/UX设计工具",
+              "external": true
+            },
+            {
+              "name": "Sketch",
+              "url": "https://www.sketch.com",
+              "icon": "fas fa-pencil-ruler",
+              "description": "矢量设计工具",
+              "external": true
+            },
+            {
+              "name": "Canva",
+              "url": "https://www.canva.com",
+              "icon": "fas fa-paint-brush",
+              "description": "在线平面设计",
+              "external": true
+            }
+          ],
+          "slug": "设计资源",
+          "cards": [
+            {
+              "pageId": "common",
+              "title": "Figma",
+              "description": "在线设计工具",
+              "url": "https://www.figma.com",
+              "safeUrl": "https://www.figma.com",
+              "icon": "fab fa-figma",
+              "type": "site",
+              "external": true,
+              "categoryId": "设计资源",
+              "categoryName": "设计资源",
+              "categoryPath": ["设计资源"],
+              "searchText": "figma 在线设计工具"
+            },
+            {
+              "pageId": "common",
+              "title": "Dribbble",
+              "description": "设计师社区",
+              "url": "https://dribbble.com",
+              "safeUrl": "https://dribbble.com",
+              "icon": "fab fa-dribbble",
+              "type": "site",
+              "external": true,
+              "categoryId": "设计资源",
+              "categoryName": "设计资源",
+              "categoryPath": ["设计资源"],
+              "searchText": "dribbble 设计师社区"
+            },
+            {
+              "pageId": "common",
+              "title": "IconFont",
+              "description": "图标资源库",
+              "url": "https://www.iconfont.cn",
+              "safeUrl": "https://www.iconfont.cn",
+              "icon": "fas fa-icons",
+              "type": "site",
+              "external": true,
+              "categoryId": "设计资源",
+              "categoryName": "设计资源",
+              "categoryPath": ["设计资源"],
+              "searchText": "iconfont 图标资源库"
+            },
+            {
+              "pageId": "common",
+              "title": "Adobe XD",
+              "description": "UI/UX设计工具",
+              "url": "https://www.adobe.com/products/xd.html",
+              "safeUrl": "https://www.adobe.com/products/xd.html",
+              "icon": "fab fa-adobe",
+              "type": "site",
+              "external": true,
+              "categoryId": "设计资源",
+              "categoryName": "设计资源",
+              "categoryPath": ["设计资源"],
+              "searchText": "adobe xd ui/ux设计工具"
+            },
+            {
+              "pageId": "common",
+              "title": "Sketch",
+              "description": "矢量设计工具",
+              "url": "https://www.sketch.com",
+              "safeUrl": "https://www.sketch.com",
+              "icon": "fas fa-pencil-ruler",
+              "type": "site",
+              "external": true,
+              "categoryId": "设计资源",
+              "categoryName": "设计资源",
+              "categoryPath": ["设计资源"],
+              "searchText": "sketch 矢量设计工具"
+            },
+            {
+              "pageId": "common",
+              "title": "Canva",
+              "description": "在线平面设计",
+              "url": "https://www.canva.com",
+              "safeUrl": "https://www.canva.com",
+              "icon": "fas fa-paint-brush",
+              "type": "site",
+              "external": true,
+              "categoryId": "设计资源",
+              "categoryName": "设计资源",
+              "categoryPath": ["设计资源"],
+              "searchText": "canva 在线平面设计"
+            }
+          ]
+        },
+        {
+          "name": "在线工具",
+          "icon": "fas fa-wrench",
+          "sites": [
+            {
+              "name": "JSON Editor",
+              "url": "https://jsoneditoronline.org",
+              "icon": "fas fa-code-branch",
+              "description": "JSON在线编辑器",
+              "external": true
+            },
+            {
+              "name": "Can I Use",
+              "url": "https://caniuse.com",
+              "icon": "fas fa-browser",
+              "description": "浏览器兼容性查询",
+              "external": true
+            },
+            {
+              "name": "TinyPNG",
+              "url": "https://tinypng.com",
+              "icon": "fas fa-compress",
+              "description": "图片压缩工具",
+              "external": true
+            },
+            {
+              "name": "Carbon",
+              "url": "https://carbon.now.sh",
+              "icon": "fas fa-code",
+              "description": "代码图片生成器",
+              "external": true
+            },
+            {
+              "name": "Excalidraw",
+              "url": "https://excalidraw.com",
+              "icon": "fas fa-pencil-alt",
+              "description": "手绘风格图表工具",
+              "external": true
+            }
+          ],
+          "slug": "在线工具",
+          "cards": [
+            {
+              "pageId": "common",
+              "title": "JSON Editor",
+              "description": "JSON在线编辑器",
+              "url": "https://jsoneditoronline.org",
+              "safeUrl": "https://jsoneditoronline.org",
+              "icon": "fas fa-code-branch",
+              "type": "site",
+              "external": true,
+              "categoryId": "在线工具",
+              "categoryName": "在线工具",
+              "categoryPath": ["在线工具"],
+              "searchText": "json editor json在线编辑器"
+            },
+            {
+              "pageId": "common",
+              "title": "Can I Use",
+              "description": "浏览器兼容性查询",
+              "url": "https://caniuse.com",
+              "safeUrl": "https://caniuse.com",
+              "icon": "fas fa-browser",
+              "type": "site",
+              "external": true,
+              "categoryId": "在线工具",
+              "categoryName": "在线工具",
+              "categoryPath": ["在线工具"],
+              "searchText": "can i use 浏览器兼容性查询"
+            },
+            {
+              "pageId": "common",
+              "title": "TinyPNG",
+              "description": "图片压缩工具",
+              "url": "https://tinypng.com",
+              "safeUrl": "https://tinypng.com",
+              "icon": "fas fa-compress",
+              "type": "site",
+              "external": true,
+              "categoryId": "在线工具",
+              "categoryName": "在线工具",
+              "categoryPath": ["在线工具"],
+              "searchText": "tinypng 图片压缩工具"
+            },
+            {
+              "pageId": "common",
+              "title": "Carbon",
+              "description": "代码图片生成器",
+              "url": "https://carbon.now.sh",
+              "safeUrl": "https://carbon.now.sh",
+              "icon": "fas fa-code",
+              "type": "site",
+              "external": true,
+              "categoryId": "在线工具",
+              "categoryName": "在线工具",
+              "categoryPath": ["在线工具"],
+              "searchText": "carbon 代码图片生成器"
+            },
+            {
+              "pageId": "common",
+              "title": "Excalidraw",
+              "description": "手绘风格图表工具",
+              "url": "https://excalidraw.com",
+              "safeUrl": "https://excalidraw.com",
+              "icon": "fas fa-pencil-alt",
+              "type": "site",
+              "external": true,
+              "categoryId": "在线工具",
+              "categoryName": "在线工具",
+              "categoryPath": ["在线工具"],
+              "searchText": "excalidraw 手绘风格图表工具"
+            }
+          ]
+        },
+        {
+          "name": "云服务平台",
+          "icon": "fas fa-cloud",
+          "sites": [
+            {
+              "name": "Cloudflare",
+              "url": "https://www.cloudflare.com",
+              "icon": "fas fa-cloud",
+              "description": "CDN与安全服务",
+              "external": true
+            },
+            {
+              "name": "Vercel",
+              "url": "https://vercel.com",
+              "icon": "fas fa-server",
+              "description": "前端部署平台",
+              "external": true
+            },
+            {
+              "name": "Netlify",
+              "url": "https://www.netlify.com",
+              "icon": "fas fa-globe",
+              "description": "静态网站托管",
+              "external": true
+            },
+            {
+              "name": "AWS",
+              "url": "https://aws.amazon.com",
+              "icon": "fab fa-aws",
+              "description": "亚马逊云服务",
+              "external": true
+            },
+            {
+              "name": "Azure",
+              "url": "https://azure.microsoft.com",
+              "icon": "fab fa-microsoft",
+              "description": "微软云平台",
+              "external": true
+            },
+            {
+              "name": "Google Cloud",
+              "url": "https://cloud.google.com",
+              "icon": "fab fa-google",
+              "description": "谷歌云平台",
+              "external": true
+            }
+          ],
+          "slug": "云服务平台",
+          "cards": [
+            {
+              "pageId": "common",
+              "title": "Cloudflare",
+              "description": "CDN与安全服务",
+              "url": "https://www.cloudflare.com",
+              "safeUrl": "https://www.cloudflare.com",
+              "icon": "fas fa-cloud",
+              "type": "site",
+              "external": true,
+              "categoryId": "云服务平台",
+              "categoryName": "云服务平台",
+              "categoryPath": ["云服务平台"],
+              "searchText": "cloudflare cdn与安全服务"
+            },
+            {
+              "pageId": "common",
+              "title": "Vercel",
+              "description": "前端部署平台",
+              "url": "https://vercel.com",
+              "safeUrl": "https://vercel.com",
+              "icon": "fas fa-server",
+              "type": "site",
+              "external": true,
+              "categoryId": "云服务平台",
+              "categoryName": "云服务平台",
+              "categoryPath": ["云服务平台"],
+              "searchText": "vercel 前端部署平台"
+            },
+            {
+              "pageId": "common",
+              "title": "Netlify",
+              "description": "静态网站托管",
+              "url": "https://www.netlify.com",
+              "safeUrl": "https://www.netlify.com",
+              "icon": "fas fa-globe",
+              "type": "site",
+              "external": true,
+              "categoryId": "云服务平台",
+              "categoryName": "云服务平台",
+              "categoryPath": ["云服务平台"],
+              "searchText": "netlify 静态网站托管"
+            },
+            {
+              "pageId": "common",
+              "title": "AWS",
+              "description": "亚马逊云服务",
+              "url": "https://aws.amazon.com",
+              "safeUrl": "https://aws.amazon.com",
+              "icon": "fab fa-aws",
+              "type": "site",
+              "external": true,
+              "categoryId": "云服务平台",
+              "categoryName": "云服务平台",
+              "categoryPath": ["云服务平台"],
+              "searchText": "aws 亚马逊云服务"
+            },
+            {
+              "pageId": "common",
+              "title": "Azure",
+              "description": "微软云平台",
+              "url": "https://azure.microsoft.com",
+              "safeUrl": "https://azure.microsoft.com",
+              "icon": "fab fa-microsoft",
+              "type": "site",
+              "external": true,
+              "categoryId": "云服务平台",
+              "categoryName": "云服务平台",
+              "categoryPath": ["云服务平台"],
+              "searchText": "azure 微软云平台"
+            },
+            {
+              "pageId": "common",
+              "title": "Google Cloud",
+              "description": "谷歌云平台",
+              "url": "https://cloud.google.com",
+              "safeUrl": "https://cloud.google.com",
+              "icon": "fab fa-google",
+              "type": "site",
+              "external": true,
+              "categoryId": "云服务平台",
+              "categoryName": "云服务平台",
+              "categoryPath": ["云服务平台"],
+              "searchText": "google cloud 谷歌云平台"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "项目",
+      "icon": "fas fa-project-diagram",
+      "id": "projects",
+      "isActive": false,
+      "active": false,
+      "submenu": [
+        {
+          "name": "个人项目",
+          "icon": "fas fa-code",
+          "sites": [
+            {
+              "name": "Blog",
+              "icon": "fab fa-github",
+              "description": "静态托管的个人博客，从fuwari模板生成",
+              "url": "https://github.com/nczxe/fuwariT",
+              "external": true,
+              "language": "JavaScript",
+              "languageColor": "#f1e05a",
+              "stars": 0,
+              "forks": 0
+            },
+            {
+              "name": "CN-Blog",
+              "icon": "fab fa-github",
+              "description": "用于CN地区的个人博客，从fuwari模板生成",
+              "url": "https://github.com/nczxe/FuwariT-CN",
+              "external": true,
+              "language": "JavaScript",
+              "languageColor": "#f1e05a",
+              "stars": 0,
+              "forks": 0
+            },
+            {
+              "name": "Xget",
+              "icon": "fab fa-github",
+              "description": "Xget自行部署于wokers的版本",
+              "url": "https://github.com/nczxe/xget",
+              "external": true,
+              "language": "JavaScript",
+              "languageColor": "#f1e05a",
+              "stars": 0,
+              "forks": 0
+            }
+          ],
+          "slug": "个人项目",
+          "cards": [
+            {
+              "pageId": "projects",
+              "title": "Blog",
+              "description": "静态托管的个人博客，从fuwari模板生成",
+              "url": "https://github.com/nczxe/fuwariT",
+              "safeUrl": "https://github.com/nczxe/fuwariT",
+              "icon": "fab fa-github",
+              "type": "site",
+              "style": "repo",
+              "external": true,
+              "categoryId": "个人项目",
+              "categoryName": "个人项目",
+              "categoryPath": ["个人项目"],
+              "language": "JavaScript",
+              "languageColor": "#f1e05a",
+              "stars": 0,
+              "forks": 0,
+              "searchText": "blog 静态托管的个人博客，从fuwari模板生成"
+            },
+            {
+              "pageId": "projects",
+              "title": "CN-Blog",
+              "description": "用于CN地区的个人博客，从fuwari模板生成",
+              "url": "https://github.com/nczxe/FuwariT-CN",
+              "safeUrl": "https://github.com/nczxe/FuwariT-CN",
+              "icon": "fab fa-github",
+              "type": "site",
+              "style": "repo",
+              "external": true,
+              "categoryId": "个人项目",
+              "categoryName": "个人项目",
+              "categoryPath": ["个人项目"],
+              "language": "JavaScript",
+              "languageColor": "#f1e05a",
+              "stars": 0,
+              "forks": 0,
+              "searchText": "cn-blog 用于cn地区的个人博客，从fuwari模板生成"
+            },
+            {
+              "pageId": "projects",
+              "title": "Xget",
+              "description": "Xget自行部署于wokers的版本",
+              "url": "https://github.com/nczxe/xget",
+              "safeUrl": "https://github.com/nczxe/xget",
+              "icon": "fab fa-github",
+              "type": "site",
+              "style": "repo",
+              "external": true,
+              "categoryId": "个人项目",
+              "categoryName": "个人项目",
+              "categoryPath": ["个人项目"],
+              "language": "JavaScript",
+              "languageColor": "#f1e05a",
+              "stars": 0,
+              "forks": 0,
+              "searchText": "xget xget自行部署于wokers的版本"
+            }
+          ]
+        },
+        {
+          "name": "star",
+          "icon": "fas fa-star",
+          "sites": [
+            {
+              "name": "fuwari",
+              "icon": "fab fa-github",
+              "description": "一个基于astro的个人博客模板",
+              "url": "https://github.com/saicaca/fuwari",
+              "external": true,
+              "language": "Astro",
+              "languageColor": "#ff5a03",
+              "stars": 4644,
+              "forks": 1241
+            },
+            {
+              "name": "telegraph-Image",
+              "icon": "fab fa-github",
+              "description": "一个基于telegraph与Cloudflare Pages的图床服务",
+              "url": "https://github.com/x-dr/telegraph-Image",
+              "external": true,
+              "language": "JavaScript",
+              "languageColor": "#f1e05a",
+              "stars": 1559,
+              "forks": 1170
+            },
+            {
+              "name": "DigitalPlatDev/FreeDomain",
+              "icon": "fab fa-github",
+              "description": "一个免费域名获取服务项目地址，可能需要KYC验证",
+              "url": "https://github.com/DigitalPlatDev/FreeDomain",
+              "external": true,
+              "language": "HTML",
+              "languageColor": "#e34c26",
+              "stars": 175609,
+              "forks": 3512
+            }
+          ],
+          "slug": "star",
+          "cards": [
+            {
+              "pageId": "projects",
+              "title": "fuwari",
+              "description": "一个基于astro的个人博客模板",
+              "url": "https://github.com/saicaca/fuwari",
+              "safeUrl": "https://github.com/saicaca/fuwari",
+              "icon": "fab fa-github",
+              "type": "site",
+              "style": "repo",
+              "external": true,
+              "categoryId": "star",
+              "categoryName": "star",
+              "categoryPath": ["star"],
+              "language": "Astro",
+              "languageColor": "#ff5a03",
+              "stars": 4644,
+              "forks": 1241,
+              "searchText": "fuwari 一个基于astro的个人博客模板"
+            },
+            {
+              "pageId": "projects",
+              "title": "telegraph-Image",
+              "description": "一个基于telegraph与Cloudflare Pages的图床服务",
+              "url": "https://github.com/x-dr/telegraph-Image",
+              "safeUrl": "https://github.com/x-dr/telegraph-Image",
+              "icon": "fab fa-github",
+              "type": "site",
+              "style": "repo",
+              "external": true,
+              "categoryId": "star",
+              "categoryName": "star",
+              "categoryPath": ["star"],
+              "language": "JavaScript",
+              "languageColor": "#f1e05a",
+              "stars": 1559,
+              "forks": 1170,
+              "searchText": "telegraph-image 一个基于telegraph与cloudflare pages的图床服务"
+            },
+            {
+              "pageId": "projects",
+              "title": "DigitalPlatDev/FreeDomain",
+              "description": "一个免费域名获取服务项目地址，可能需要KYC验证",
+              "url": "https://github.com/DigitalPlatDev/FreeDomain",
+              "safeUrl": "https://github.com/DigitalPlatDev/FreeDomain",
+              "icon": "fab fa-github",
+              "type": "site",
+              "style": "repo",
+              "external": true,
+              "categoryId": "star",
+              "categoryName": "star",
+              "categoryPath": ["star"],
+              "language": "HTML",
+              "languageColor": "#e34c26",
+              "stars": 175609,
+              "forks": 3512,
+              "searchText": "digitalplatdev/freedomain 一个免费域名获取服务项目地址，可能需要kyc验证"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "文章",
+      "icon": "fas fa-book",
+      "id": "articles",
+      "isActive": false,
+      "active": false,
+      "submenu": [
+        {
+          "name": "个人博客",
+          "icon": "fas fa-rss",
+          "sites": [
+            {
+              "name": "Blog内容",
+              "icon": "fas fa-pen",
+              "description": "技术文章与随笔",
+              "url": "https://blog.tncrr.us.kg/",
+              "external": true
+            }
+          ],
+          "slug": "个人博客",
+          "cards": [
+            {
+              "pageId": "articles",
+              "title": "Blog内容",
+              "description": "技术文章与随笔",
+              "url": "https://blog.tncrr.us.kg/",
+              "safeUrl": "https://blog.tncrr.us.kg/",
+              "icon": "fas fa-pen",
+              "type": "site",
+              "external": true,
+              "categoryId": "个人博客",
+              "categoryName": "个人博客",
+              "categoryPath": ["个人博客"],
+              "searchText": "blog内容 技术文章与随笔"
+            }
+          ]
+        },
+        {
+          "name": "官方博客",
+          "icon": "fas fa-rss",
+          "sites": [
+            {
+              "name": "GitHub Blog",
+              "icon": "fab fa-github",
+              "description": "GitHub 官方博客（工程/产品/安全）",
+              "url": "https://github.blog/",
+              "external": true
+            },
+            {
+              "name": "Cloudflare Blog",
+              "icon": "fas fa-cloud",
+              "description": "Cloudflare 工程与安全博客",
+              "url": "https://blog.cloudflare.com/",
+              "external": true
+            }
+          ],
+          "slug": "官方博客",
+          "cards": [
+            {
+              "pageId": "articles",
+              "title": "GitHub Blog",
+              "description": "GitHub 官方博客（工程/产品/安全）",
+              "url": "https://github.blog/",
+              "safeUrl": "https://github.blog/",
+              "icon": "fab fa-github",
+              "type": "site",
+              "external": true,
+              "categoryId": "官方博客",
+              "categoryName": "官方博客",
+              "categoryPath": ["官方博客"],
+              "searchText": "github blog github 官方博客（工程/产品/安全）"
+            },
+            {
+              "pageId": "articles",
+              "title": "Cloudflare Blog",
+              "description": "Cloudflare 工程与安全博客",
+              "url": "https://blog.cloudflare.com/",
+              "safeUrl": "https://blog.cloudflare.com/",
+              "icon": "fas fa-cloud",
+              "type": "site",
+              "external": true,
+              "categoryId": "官方博客",
+              "categoryName": "官方博客",
+              "categoryPath": ["官方博客"],
+              "searchText": "cloudflare blog cloudflare 工程与安全博客"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书签",
+      "icon": "fas fa-bookmark",
+      "id": "bookmarks",
+      "isActive": false,
+      "active": false,
+      "submenu": [
+        {
+          "name": "常用网站",
+          "icon": "fas fa-star",
+          "sites": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/",
+              "icon": "fab fa-github",
+              "description": "代码托管平台",
+              "external": true
+            },
+            {
+              "name": "Stack Overflow",
+              "url": "https://stackoverflow.com/",
+              "icon": "fab fa-stack-overflow",
+              "description": "程序员问答社区",
+              "external": true
+            },
+            {
+              "name": "MDN Web Docs",
+              "url": "https://developer.mozilla.org/",
+              "icon": "fas fa-book",
+              "description": "Web开发文档",
+              "external": true
+            }
+          ],
+          "slug": "常用网站",
+          "cards": [
+            {
+              "pageId": "bookmarks",
+              "title": "GitHub",
+              "description": "代码托管平台",
+              "url": "https://github.com/",
+              "safeUrl": "https://github.com/",
+              "icon": "fab fa-github",
+              "type": "site",
+              "external": true,
+              "categoryId": "常用网站",
+              "categoryName": "常用网站",
+              "categoryPath": ["常用网站"],
+              "searchText": "github 代码托管平台"
+            },
+            {
+              "pageId": "bookmarks",
+              "title": "Stack Overflow",
+              "description": "程序员问答社区",
+              "url": "https://stackoverflow.com/",
+              "safeUrl": "https://stackoverflow.com/",
+              "icon": "fab fa-stack-overflow",
+              "type": "site",
+              "external": true,
+              "categoryId": "常用网站",
+              "categoryName": "常用网站",
+              "categoryPath": ["常用网站"],
+              "searchText": "stack overflow 程序员问答社区"
+            },
+            {
+              "pageId": "bookmarks",
+              "title": "MDN Web Docs",
+              "description": "Web开发文档",
+              "url": "https://developer.mozilla.org/",
+              "safeUrl": "https://developer.mozilla.org/",
+              "icon": "fas fa-book",
+              "type": "site",
+              "external": true,
+              "categoryId": "常用网站",
+              "categoryName": "常用网站",
+              "categoryPath": ["常用网站"],
+              "searchText": "mdn web docs web开发文档"
+            }
+          ]
+        },
+        {
+          "name": "社交媒体",
+          "icon": "fas fa-share-alt",
+          "groups": [
+            {
+              "name": "国际平台",
+              "icon": "fas fa-globe",
+              "sites": [
+                {
+                  "name": "X",
+                  "url": "https://x.com/",
+                  "icon": "fab fa-twitter",
+                  "description": "微博客社交平台",
+                  "external": true
+                },
+                {
+                  "name": "LinkedIn",
+                  "url": "https://www.linkedin.com/",
+                  "icon": "fab fa-linkedin",
+                  "description": "职业社交网络",
+                  "external": true
+                },
+                {
+                  "name": "Facebook",
+                  "url": "https://www.facebook.com/",
+                  "icon": "fab fa-facebook",
+                  "description": "社交网络服务",
+                  "external": true
+                }
+              ],
+              "cards": [
+                {
+                  "pageId": "bookmarks",
+                  "title": "X",
+                  "description": "微博客社交平台",
+                  "url": "https://x.com/",
+                  "safeUrl": "https://x.com/",
+                  "icon": "fab fa-twitter",
+                  "type": "site",
+                  "external": true,
+                  "categoryId": "国际平台",
+                  "categoryName": "国际平台",
+                  "categoryPath": ["社交媒体", "国际平台"],
+                  "searchText": "x 微博客社交平台"
+                },
+                {
+                  "pageId": "bookmarks",
+                  "title": "LinkedIn",
+                  "description": "职业社交网络",
+                  "url": "https://www.linkedin.com/",
+                  "safeUrl": "https://www.linkedin.com/",
+                  "icon": "fab fa-linkedin",
+                  "type": "site",
+                  "external": true,
+                  "categoryId": "国际平台",
+                  "categoryName": "国际平台",
+                  "categoryPath": ["社交媒体", "国际平台"],
+                  "searchText": "linkedin 职业社交网络"
+                },
+                {
+                  "pageId": "bookmarks",
+                  "title": "Facebook",
+                  "description": "社交网络服务",
+                  "url": "https://www.facebook.com/",
+                  "safeUrl": "https://www.facebook.com/",
+                  "icon": "fab fa-facebook",
+                  "type": "site",
+                  "external": true,
+                  "categoryId": "国际平台",
+                  "categoryName": "国际平台",
+                  "categoryPath": ["社交媒体", "国际平台"],
+                  "searchText": "facebook 社交网络服务"
+                }
+              ]
+            },
+            {
+              "name": "国内平台",
+              "icon": "fas fa-map-marker-alt",
+              "sites": [
+                {
+                  "name": "微博",
+                  "url": "https://weibo.com/",
+                  "icon": "fas fa-comment",
+                  "description": "中文社交媒体平台",
+                  "external": true
+                },
+                {
+                  "name": "知乎",
+                  "url": "https://www.zhihu.com/",
+                  "icon": "fas fa-question-circle",
+                  "description": "中文问答社区",
+                  "external": true
+                },
+                {
+                  "name": "B站",
+                  "url": "https://www.bilibili.com/",
+                  "icon": "fas fa-video",
+                  "description": "弹幕视频网站",
+                  "external": true
+                }
+              ],
+              "cards": [
+                {
+                  "pageId": "bookmarks",
+                  "title": "微博",
+                  "description": "中文社交媒体平台",
+                  "url": "https://weibo.com/",
+                  "safeUrl": "https://weibo.com/",
+                  "icon": "fas fa-comment",
+                  "type": "site",
+                  "external": true,
+                  "categoryId": "国内平台",
+                  "categoryName": "国内平台",
+                  "categoryPath": ["社交媒体", "国内平台"],
+                  "searchText": "微博 中文社交媒体平台"
+                },
+                {
+                  "pageId": "bookmarks",
+                  "title": "知乎",
+                  "description": "中文问答社区",
+                  "url": "https://www.zhihu.com/",
+                  "safeUrl": "https://www.zhihu.com/",
+                  "icon": "fas fa-question-circle",
+                  "type": "site",
+                  "external": true,
+                  "categoryId": "国内平台",
+                  "categoryName": "国内平台",
+                  "categoryPath": ["社交媒体", "国内平台"],
+                  "searchText": "知乎 中文问答社区"
+                },
+                {
+                  "pageId": "bookmarks",
+                  "title": "B站",
+                  "description": "弹幕视频网站",
+                  "url": "https://www.bilibili.com/",
+                  "safeUrl": "https://www.bilibili.com/",
+                  "icon": "fas fa-video",
+                  "type": "site",
+                  "external": true,
+                  "categoryId": "国内平台",
+                  "categoryName": "国内平台",
+                  "categoryPath": ["社交媒体", "国内平台"],
+                  "searchText": "b站 弹幕视频网站"
+                }
+              ]
+            }
+          ],
+          "sites": [],
+          "slug": "社交媒体",
+          "cards": []
+        },
+        {
+          "name": "技术资源",
+          "icon": "fas fa-laptop-code",
+          "subcategories": [
+            {
+              "name": "前端开发",
+              "icon": "fas fa-code",
+              "groups": [
+                {
+                  "name": "框架库",
+                  "icon": "fas fa-cube",
+                  "sites": [
+                    {
+                      "name": "React",
+                      "url": "https://reactjs.org/",
+                      "icon": "fab fa-react",
+                      "description": "React官方文档",
+                      "external": true
+                    },
+                    {
+                      "name": "Vue.js",
+                      "url": "https://vuejs.org/",
+                      "icon": "fab fa-vuejs",
+                      "description": "Vue.js官方文档",
+                      "external": true
+                    },
+                    {
+                      "name": "Angular",
+                      "url": "https://angular.io/",
+                      "icon": "fab fa-angular",
+                      "description": "Angular官方文档",
+                      "external": true
+                    }
+                  ],
+                  "cards": [
+                    {
+                      "pageId": "bookmarks",
+                      "title": "React",
+                      "description": "React官方文档",
+                      "url": "https://reactjs.org/",
+                      "safeUrl": "https://reactjs.org/",
+                      "icon": "fab fa-react",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "框架库",
+                      "categoryName": "框架库",
+                      "categoryPath": ["技术资源", "前端开发", "框架库"],
+                      "searchText": "react react官方文档"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Vue.js",
+                      "description": "Vue.js官方文档",
+                      "url": "https://vuejs.org/",
+                      "safeUrl": "https://vuejs.org/",
+                      "icon": "fab fa-vuejs",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "框架库",
+                      "categoryName": "框架库",
+                      "categoryPath": ["技术资源", "前端开发", "框架库"],
+                      "searchText": "vue.js vue.js官方文档"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Angular",
+                      "description": "Angular官方文档",
+                      "url": "https://angular.io/",
+                      "safeUrl": "https://angular.io/",
+                      "icon": "fab fa-angular",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "框架库",
+                      "categoryName": "框架库",
+                      "categoryPath": ["技术资源", "前端开发", "框架库"],
+                      "searchText": "angular angular官方文档"
+                    }
+                  ]
+                },
+                {
+                  "name": "状态管理",
+                  "icon": "fas fa-database",
+                  "sites": [
+                    {
+                      "name": "Redux",
+                      "url": "https://redux.js.org/",
+                      "icon": "fas fa-database",
+                      "description": "Redux状态管理",
+                      "external": true
+                    },
+                    {
+                      "name": "Vuex",
+                      "url": "https://vuex.vuejs.org/",
+                      "icon": "fas fa-database",
+                      "description": "Vue状态管理",
+                      "external": true
+                    },
+                    {
+                      "name": "MobX",
+                      "url": "https://mobx.js.org/",
+                      "icon": "fas fa-react",
+                      "description": "响应式状态管理",
+                      "external": true
+                    }
+                  ],
+                  "cards": [
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Redux",
+                      "description": "Redux状态管理",
+                      "url": "https://redux.js.org/",
+                      "safeUrl": "https://redux.js.org/",
+                      "icon": "fas fa-database",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "状态管理",
+                      "categoryName": "状态管理",
+                      "categoryPath": ["技术资源", "前端开发", "状态管理"],
+                      "searchText": "redux redux状态管理"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Vuex",
+                      "description": "Vue状态管理",
+                      "url": "https://vuex.vuejs.org/",
+                      "safeUrl": "https://vuex.vuejs.org/",
+                      "icon": "fas fa-database",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "状态管理",
+                      "categoryName": "状态管理",
+                      "categoryPath": ["技术资源", "前端开发", "状态管理"],
+                      "searchText": "vuex vue状态管理"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "MobX",
+                      "description": "响应式状态管理",
+                      "url": "https://mobx.js.org/",
+                      "safeUrl": "https://mobx.js.org/",
+                      "icon": "fas fa-react",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "状态管理",
+                      "categoryName": "状态管理",
+                      "categoryPath": ["技术资源", "前端开发", "状态管理"],
+                      "searchText": "mobx 响应式状态管理"
+                    }
+                  ]
+                },
+                {
+                  "name": "构建工具",
+                  "icon": "fas fa-tools",
+                  "sites": [
+                    {
+                      "name": "Webpack",
+                      "url": "https://webpack.js.org/",
+                      "icon": "fas fa-cube",
+                      "description": "模块打包工具",
+                      "external": true
+                    },
+                    {
+                      "name": "Vite",
+                      "url": "https://vitejs.dev/",
+                      "icon": "fas fa-bolt",
+                      "description": "下一代前端构建工具",
+                      "external": true
+                    },
+                    {
+                      "name": "Rollup",
+                      "url": "https://rollupjs.org/",
+                      "icon": "fas fa-compress",
+                      "description": "模块打包器",
+                      "external": true
+                    }
+                  ],
+                  "cards": [
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Webpack",
+                      "description": "模块打包工具",
+                      "url": "https://webpack.js.org/",
+                      "safeUrl": "https://webpack.js.org/",
+                      "icon": "fas fa-cube",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "构建工具",
+                      "categoryName": "构建工具",
+                      "categoryPath": ["技术资源", "前端开发", "构建工具"],
+                      "searchText": "webpack 模块打包工具"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Vite",
+                      "description": "下一代前端构建工具",
+                      "url": "https://vitejs.dev/",
+                      "safeUrl": "https://vitejs.dev/",
+                      "icon": "fas fa-bolt",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "构建工具",
+                      "categoryName": "构建工具",
+                      "categoryPath": ["技术资源", "前端开发", "构建工具"],
+                      "searchText": "vite 下一代前端构建工具"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Rollup",
+                      "description": "模块打包器",
+                      "url": "https://rollupjs.org/",
+                      "safeUrl": "https://rollupjs.org/",
+                      "icon": "fas fa-compress",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "构建工具",
+                      "categoryName": "构建工具",
+                      "categoryPath": ["技术资源", "前端开发", "构建工具"],
+                      "searchText": "rollup 模块打包器"
+                    }
+                  ]
+                }
+              ],
+              "slug": "前端开发",
+              "cards": []
+            },
+            {
+              "name": "后端开发",
+              "icon": "fas fa-server",
+              "groups": [
+                {
+                  "name": "Node.js生态",
+                  "icon": "fab fa-node-js",
+                  "sites": [
+                    {
+                      "name": "Express",
+                      "url": "https://expressjs.com/",
+                      "icon": "fas fa-server",
+                      "description": "Node.js Web框架",
+                      "external": true
+                    },
+                    {
+                      "name": "Koa",
+                      "url": "https://koajs.com/",
+                      "icon": "fas fa-leaf",
+                      "forceIconMode": "manual",
+                      "description": "下一代Node.js框架",
+                      "external": true
+                    },
+                    {
+                      "name": "NestJS",
+                      "url": "https://nestjs.com/",
+                      "icon": "fas fa-home",
+                      "description": "Node.js企业级框架",
+                      "external": true
+                    }
+                  ],
+                  "cards": [
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Express",
+                      "description": "Node.js Web框架",
+                      "url": "https://expressjs.com/",
+                      "safeUrl": "https://expressjs.com/",
+                      "icon": "fas fa-server",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "Node.js生态",
+                      "categoryName": "Node.js生态",
+                      "categoryPath": ["技术资源", "后端开发", "Node.js生态"],
+                      "searchText": "express node.js web框架"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Koa",
+                      "description": "下一代Node.js框架",
+                      "url": "https://koajs.com/",
+                      "safeUrl": "https://koajs.com/",
+                      "icon": "fas fa-leaf",
+                      "type": "site",
+                      "forceIconMode": "manual",
+                      "external": true,
+                      "categoryId": "Node.js生态",
+                      "categoryName": "Node.js生态",
+                      "categoryPath": ["技术资源", "后端开发", "Node.js生态"],
+                      "searchText": "koa 下一代node.js框架"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "NestJS",
+                      "description": "Node.js企业级框架",
+                      "url": "https://nestjs.com/",
+                      "safeUrl": "https://nestjs.com/",
+                      "icon": "fas fa-home",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "Node.js生态",
+                      "categoryName": "Node.js生态",
+                      "categoryPath": ["技术资源", "后端开发", "Node.js生态"],
+                      "searchText": "nestjs node.js企业级框架"
+                    }
+                  ]
+                },
+                {
+                  "name": "Python框架",
+                  "icon": "fab fa-python",
+                  "sites": [
+                    {
+                      "name": "Django",
+                      "url": "https://www.djangoproject.com/",
+                      "icon": "fab fa-python",
+                      "description": "Python Web框架",
+                      "external": true
+                    },
+                    {
+                      "name": "Flask",
+                      "url": "https://flask.palletsprojects.com/",
+                      "icon": "fas fa-flask",
+                      "description": "Python微框架",
+                      "external": true
+                    },
+                    {
+                      "name": "FastAPI",
+                      "url": "https://fastapi.tiangolo.com/",
+                      "icon": "fas fa-bolt",
+                      "description": "现代Python Web框架",
+                      "external": true
+                    }
+                  ],
+                  "cards": [
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Django",
+                      "description": "Python Web框架",
+                      "url": "https://www.djangoproject.com/",
+                      "safeUrl": "https://www.djangoproject.com/",
+                      "icon": "fab fa-python",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "Python框架",
+                      "categoryName": "Python框架",
+                      "categoryPath": ["技术资源", "后端开发", "Python框架"],
+                      "searchText": "django python web框架"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Flask",
+                      "description": "Python微框架",
+                      "url": "https://flask.palletsprojects.com/",
+                      "safeUrl": "https://flask.palletsprojects.com/",
+                      "icon": "fas fa-flask",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "Python框架",
+                      "categoryName": "Python框架",
+                      "categoryPath": ["技术资源", "后端开发", "Python框架"],
+                      "searchText": "flask python微框架"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "FastAPI",
+                      "description": "现代Python Web框架",
+                      "url": "https://fastapi.tiangolo.com/",
+                      "safeUrl": "https://fastapi.tiangolo.com/",
+                      "icon": "fas fa-bolt",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "Python框架",
+                      "categoryName": "Python框架",
+                      "categoryPath": ["技术资源", "后端开发", "Python框架"],
+                      "searchText": "fastapi 现代python web框架"
+                    }
+                  ]
+                }
+              ],
+              "slug": "后端开发",
+              "cards": []
+            }
+          ],
+          "sites": [],
+          "slug": "技术资源",
+          "cards": []
+        },
+        {
+          "name": "设计资源",
+          "icon": "fas fa-palette",
+          "subcategories": [
+            {
+              "name": "UI设计工具",
+              "icon": "fas fa-paint-brush",
+              "groups": [
+                {
+                  "name": "原型设计",
+                  "icon": "fas fa-drafting-compass",
+                  "sites": [
+                    {
+                      "name": "Figma",
+                      "url": "https://www.figma.com/",
+                      "icon": "fab fa-figma",
+                      "description": "协作式UI设计工具",
+                      "external": true
+                    },
+                    {
+                      "name": "Sketch",
+                      "url": "https://www.sketch.com/",
+                      "icon": "fab fa-sketch",
+                      "description": "Mac平台UI设计工具",
+                      "external": true
+                    },
+                    {
+                      "name": "Adobe XD",
+                      "url": "https://www.adobe.com/products/xd.html",
+                      "icon": "fab fa-adobe",
+                      "description": "Adobe UI设计工具",
+                      "external": true
+                    }
+                  ],
+                  "cards": [
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Figma",
+                      "description": "协作式UI设计工具",
+                      "url": "https://www.figma.com/",
+                      "safeUrl": "https://www.figma.com/",
+                      "icon": "fab fa-figma",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "原型设计",
+                      "categoryName": "原型设计",
+                      "categoryPath": ["设计资源", "UI设计工具", "原型设计"],
+                      "searchText": "figma 协作式ui设计工具"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Sketch",
+                      "description": "Mac平台UI设计工具",
+                      "url": "https://www.sketch.com/",
+                      "safeUrl": "https://www.sketch.com/",
+                      "icon": "fab fa-sketch",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "原型设计",
+                      "categoryName": "原型设计",
+                      "categoryPath": ["设计资源", "UI设计工具", "原型设计"],
+                      "searchText": "sketch mac平台ui设计工具"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Adobe XD",
+                      "description": "Adobe UI设计工具",
+                      "url": "https://www.adobe.com/products/xd.html",
+                      "safeUrl": "https://www.adobe.com/products/xd.html",
+                      "icon": "fab fa-adobe",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "原型设计",
+                      "categoryName": "原型设计",
+                      "categoryPath": ["设计资源", "UI设计工具", "原型设计"],
+                      "searchText": "adobe xd adobe ui设计工具"
+                    }
+                  ]
+                },
+                {
+                  "name": "设计系统",
+                  "icon": "fas fa-th-large",
+                  "sites": [
+                    {
+                      "name": "Ant Design",
+                      "url": "https://ant.design/",
+                      "icon": "fas fa-th",
+                      "forceIconMode": "manual",
+                      "description": "企业级UI设计语言",
+                      "external": true
+                    },
+                    {
+                      "name": "Material Design",
+                      "url": "https://material.io/design",
+                      "icon": "fas fa-cube",
+                      "description": "Google设计系统",
+                      "external": true
+                    },
+                    {
+                      "name": "Bootstrap",
+                      "url": "https://getbootstrap.com/",
+                      "icon": "fab fa-bootstrap",
+                      "description": "响应式CSS框架",
+                      "external": true
+                    }
+                  ],
+                  "cards": [
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Ant Design",
+                      "description": "企业级UI设计语言",
+                      "url": "https://ant.design/",
+                      "safeUrl": "https://ant.design/",
+                      "icon": "fas fa-th",
+                      "type": "site",
+                      "forceIconMode": "manual",
+                      "external": true,
+                      "categoryId": "设计系统",
+                      "categoryName": "设计系统",
+                      "categoryPath": ["设计资源", "UI设计工具", "设计系统"],
+                      "searchText": "ant design 企业级ui设计语言"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Material Design",
+                      "description": "Google设计系统",
+                      "url": "https://material.io/design",
+                      "safeUrl": "https://material.io/design",
+                      "icon": "fas fa-cube",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "设计系统",
+                      "categoryName": "设计系统",
+                      "categoryPath": ["设计资源", "UI设计工具", "设计系统"],
+                      "searchText": "material design google设计系统"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Bootstrap",
+                      "description": "响应式CSS框架",
+                      "url": "https://getbootstrap.com/",
+                      "safeUrl": "https://getbootstrap.com/",
+                      "icon": "fab fa-bootstrap",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "设计系统",
+                      "categoryName": "设计系统",
+                      "categoryPath": ["设计资源", "UI设计工具", "设计系统"],
+                      "searchText": "bootstrap 响应式css框架"
+                    }
+                  ]
+                }
+              ],
+              "slug": "ui设计工具",
+              "cards": []
+            },
+            {
+              "name": "视觉资源",
+              "icon": "fas fa-image",
+              "groups": [
+                {
+                  "name": "图标库",
+                  "icon": "fas fa-icons",
+                  "sites": [
+                    {
+                      "name": "Font Awesome",
+                      "url": "https://fontawesome.com/",
+                      "icon": "fab fa-font-awesome",
+                      "description": "图标库",
+                      "external": true
+                    },
+                    {
+                      "name": "Iconfont",
+                      "url": "https://www.iconfont.cn/",
+                      "icon": "fas fa-icons",
+                      "description": "阿里巴巴图标库",
+                      "external": true
+                    },
+                    {
+                      "name": "Feather Icons",
+                      "url": "https://feathericons.com/",
+                      "icon": "fas fa-feather",
+                      "description": "简洁的图标库",
+                      "external": true
+                    }
+                  ],
+                  "cards": [
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Font Awesome",
+                      "description": "图标库",
+                      "url": "https://fontawesome.com/",
+                      "safeUrl": "https://fontawesome.com/",
+                      "icon": "fab fa-font-awesome",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "图标库",
+                      "categoryName": "图标库",
+                      "categoryPath": ["设计资源", "视觉资源", "图标库"],
+                      "searchText": "font awesome 图标库"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Iconfont",
+                      "description": "阿里巴巴图标库",
+                      "url": "https://www.iconfont.cn/",
+                      "safeUrl": "https://www.iconfont.cn/",
+                      "icon": "fas fa-icons",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "图标库",
+                      "categoryName": "图标库",
+                      "categoryPath": ["设计资源", "视觉资源", "图标库"],
+                      "searchText": "iconfont 阿里巴巴图标库"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Feather Icons",
+                      "description": "简洁的图标库",
+                      "url": "https://feathericons.com/",
+                      "safeUrl": "https://feathericons.com/",
+                      "icon": "fas fa-feather",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "图标库",
+                      "categoryName": "图标库",
+                      "categoryPath": ["设计资源", "视觉资源", "图标库"],
+                      "searchText": "feather icons 简洁的图标库"
+                    }
+                  ]
+                },
+                {
+                  "name": "配色方案",
+                  "icon": "fas fa-palette",
+                  "sites": [
+                    {
+                      "name": "Coolors",
+                      "url": "https://coolors.co/",
+                      "icon": "fas fa-palette",
+                      "description": "在线配色方案生成器",
+                      "external": true
+                    },
+                    {
+                      "name": "Adobe Color",
+                      "url": "https://color.adobe.com/",
+                      "icon": "fab fa-adobe",
+                      "description": "Adobe配色工具",
+                      "external": true
+                    },
+                    {
+                      "name": "Paletton",
+                      "url": "https://paletton.com/",
+                      "icon": "fas fa-palette",
+                      "description": "配色方案设计工具",
+                      "external": true
+                    }
+                  ],
+                  "cards": [
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Coolors",
+                      "description": "在线配色方案生成器",
+                      "url": "https://coolors.co/",
+                      "safeUrl": "https://coolors.co/",
+                      "icon": "fas fa-palette",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "配色方案",
+                      "categoryName": "配色方案",
+                      "categoryPath": ["设计资源", "视觉资源", "配色方案"],
+                      "searchText": "coolors 在线配色方案生成器"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Adobe Color",
+                      "description": "Adobe配色工具",
+                      "url": "https://color.adobe.com/",
+                      "safeUrl": "https://color.adobe.com/",
+                      "icon": "fab fa-adobe",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "配色方案",
+                      "categoryName": "配色方案",
+                      "categoryPath": ["设计资源", "视觉资源", "配色方案"],
+                      "searchText": "adobe color adobe配色工具"
+                    },
+                    {
+                      "pageId": "bookmarks",
+                      "title": "Paletton",
+                      "description": "配色方案设计工具",
+                      "url": "https://paletton.com/",
+                      "safeUrl": "https://paletton.com/",
+                      "icon": "fas fa-palette",
+                      "type": "site",
+                      "external": true,
+                      "categoryId": "配色方案",
+                      "categoryName": "配色方案",
+                      "categoryPath": ["设计资源", "视觉资源", "配色方案"],
+                      "searchText": "paletton 配色方案设计工具"
+                    }
+                  ]
+                }
+              ],
+              "slug": "视觉资源",
+              "cards": []
+            }
+          ],
+          "sites": [],
+          "slug": "设计资源",
+          "cards": []
+        },
+        {
+          "name": "开发工具",
+          "icon": "fas fa-tools",
+          "groups": [
+            {
+              "name": "代码编辑器",
+              "icon": "fas fa-code",
+              "sites": [
+                {
+                  "name": "Visual Studio Code",
+                  "url": "https://code.visualstudio.com/",
+                  "icon": "fas fa-code",
+                  "description": "微软代码编辑器",
+                  "external": true
+                },
+                {
+                  "name": "Sublime Text",
+                  "url": "https://www.sublimetext.com/",
+                  "icon": "fas fa-file-code",
+                  "description": "轻量级代码编辑器",
+                  "external": true
+                },
+                {
+                  "name": "WebStorm",
+                  "url": "https://www.jetbrains.com/webstorm/",
+                  "icon": "fab fa-js",
+                  "description": "JetBrains前端IDE",
+                  "external": true
+                }
+              ],
+              "cards": [
+                {
+                  "pageId": "bookmarks",
+                  "title": "Visual Studio Code",
+                  "description": "微软代码编辑器",
+                  "url": "https://code.visualstudio.com/",
+                  "safeUrl": "https://code.visualstudio.com/",
+                  "icon": "fas fa-code",
+                  "type": "site",
+                  "external": true,
+                  "categoryId": "代码编辑器",
+                  "categoryName": "代码编辑器",
+                  "categoryPath": ["开发工具", "代码编辑器"],
+                  "searchText": "visual studio code 微软代码编辑器"
+                },
+                {
+                  "pageId": "bookmarks",
+                  "title": "Sublime Text",
+                  "description": "轻量级代码编辑器",
+                  "url": "https://www.sublimetext.com/",
+                  "safeUrl": "https://www.sublimetext.com/",
+                  "icon": "fas fa-file-code",
+                  "type": "site",
+                  "external": true,
+                  "categoryId": "代码编辑器",
+                  "categoryName": "代码编辑器",
+                  "categoryPath": ["开发工具", "代码编辑器"],
+                  "searchText": "sublime text 轻量级代码编辑器"
+                },
+                {
+                  "pageId": "bookmarks",
+                  "title": "WebStorm",
+                  "description": "JetBrains前端IDE",
+                  "url": "https://www.jetbrains.com/webstorm/",
+                  "safeUrl": "https://www.jetbrains.com/webstorm/",
+                  "icon": "fab fa-js",
+                  "type": "site",
+                  "external": true,
+                  "categoryId": "代码编辑器",
+                  "categoryName": "代码编辑器",
+                  "categoryPath": ["开发工具", "代码编辑器"],
+                  "searchText": "webstorm jetbrains前端ide"
+                }
+              ]
+            },
+            {
+              "name": "版本控制",
+              "icon": "fas fa-code-branch",
+              "sites": [
+                {
+                  "name": "GitHub",
+                  "url": "https://github.com/",
+                  "icon": "fab fa-github",
+                  "description": "代码托管平台",
+                  "external": true
+                },
+                {
+                  "name": "GitLab",
+                  "url": "https://gitlab.com/",
+                  "icon": "fab fa-gitlab",
+                  "description": "Git代码管理平台",
+                  "external": true
+                },
+                {
+                  "name": "Bitbucket",
+                  "url": "https://bitbucket.org/",
+                  "icon": "fab fa-bitbucket",
+                  "description": "Atlassian代码托管",
+                  "external": true
+                }
+              ],
+              "cards": [
+                {
+                  "pageId": "bookmarks",
+                  "title": "GitHub",
+                  "description": "代码托管平台",
+                  "url": "https://github.com/",
+                  "safeUrl": "https://github.com/",
+                  "icon": "fab fa-github",
+                  "type": "site",
+                  "external": true,
+                  "categoryId": "版本控制",
+                  "categoryName": "版本控制",
+                  "categoryPath": ["开发工具", "版本控制"],
+                  "searchText": "github 代码托管平台"
+                },
+                {
+                  "pageId": "bookmarks",
+                  "title": "GitLab",
+                  "description": "Git代码管理平台",
+                  "url": "https://gitlab.com/",
+                  "safeUrl": "https://gitlab.com/",
+                  "icon": "fab fa-gitlab",
+                  "type": "site",
+                  "external": true,
+                  "categoryId": "版本控制",
+                  "categoryName": "版本控制",
+                  "categoryPath": ["开发工具", "版本控制"],
+                  "searchText": "gitlab git代码管理平台"
+                },
+                {
+                  "pageId": "bookmarks",
+                  "title": "Bitbucket",
+                  "description": "Atlassian代码托管",
+                  "url": "https://bitbucket.org/",
+                  "safeUrl": "https://bitbucket.org/",
+                  "icon": "fab fa-bitbucket",
+                  "type": "site",
+                  "external": true,
+                  "categoryId": "版本控制",
+                  "categoryName": "版本控制",
+                  "categoryPath": ["开发工具", "版本控制"],
+                  "searchText": "bitbucket atlassian代码托管"
+                }
+              ]
+            }
+          ],
+          "sites": [],
+          "slug": "开发工具",
+          "cards": []
+        }
+      ]
+    },
+    {
+      "name": "关于",
+      "icon": "fas fa-file-alt",
+      "id": "content",
+      "isActive": false,
+      "active": false
+    }
+  ]
+}

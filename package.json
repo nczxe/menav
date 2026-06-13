@@ -12,6 +12,7 @@
   "homepage": "https://rbetree.github.io/menav",
   "scripts": {
     "generate": "node -r ./scripts/register-ts.cjs ./scripts/generate.ts",
+    "generate-data": "node -r ./scripts/register-ts.cjs ./scripts/generate-data.ts",
     "dev": "node -r ./scripts/register-ts.cjs ./scripts/dev.ts",
     "dev:offline": "node -r ./scripts/register-ts.cjs ./scripts/dev-offline.ts",
     "init-config": "node -r ./scripts/register-ts.cjs ./scripts/init-config.ts",
@@ -46,7 +47,6 @@
   "author": "Your Name",
   "license": "AGPL-3.0-only",
   "dependencies": {
-    "@astrojs/cloudflare": "^13.6.1",
     "js-yaml": "^4.2.0",
     "markdown-it": "^14.2.0",
     "rss-parser": "^3.13.0",
